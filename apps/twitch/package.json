@@ -1,0 +1,25 @@
+{
+  "name": "@cali-bot/twitch",
+  "version": "1.0.0",
+  "description": "Twitch bot for cali-bot",
+  "main": "index.ts",
+  "private": true,
+  "license": "Apache-2.0",
+  "scripts": {
+    "start": "node dist/index.js",
+    "dev": "tsx watch index.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@cali-bot/shared": "*",
+    "dotenv": "^16.4.5",
+    "tmi.js": "^1.8.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/tmi.js": "^1.8.6",
+    "tsx": "^4.15.7",
+    "typescript": "*"
+  }
+}

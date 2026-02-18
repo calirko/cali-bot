@@ -1,0 +1,15 @@
+{
+  "name": "@cali-bot/shared",
+  "version": "1.0.0",
+  "description": "Shared utilities, types, and enums for cali-bot",
+  "main": "index.ts",
+  "private": true,
+  "license": "Apache-2.0",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "*"
+  }
+}

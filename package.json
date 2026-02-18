@@ -1,0 +1,26 @@
+{
+  "name": "cali-bot",
+  "version": "1.0.0",
+  "description": "A multi-platform bot system for calirko",
+  "repository": "https://github.com/calirko/cali-bot.git",
+  "author": "calirko <me@calirko.com>",
+  "license": "Apache-2.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "discord": "yarn workspace @cali-bot/discord start",
+    "minecraft": "yarn workspace @cali-bot/minecraft start",
+    "twitch": "yarn workspace @cali-bot/twitch start",
+    "dev:discord": "yarn workspace @cali-bot/discord dev",
+    "dev:minecraft": "yarn workspace @cali-bot/minecraft dev",
+    "dev:twitch": "yarn workspace @cali-bot/twitch dev",
+    "build": "yarn workspaces run build",
+    "typecheck": "yarn workspaces run typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}
