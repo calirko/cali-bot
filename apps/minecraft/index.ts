@@ -1,6 +1,7 @@
 import { BotStatus, logger, Platform } from '@cali-bot/shared';
 import 'dotenv/config';
 import mineflayer from 'mineflayer';
+import { startServer } from './src/server';
 
 const log = logger(Platform.Minecraft);
 
@@ -13,6 +14,13 @@ if (!host || !username) {
   process.exit(1);
 }
 
+// Start the REST API
+startServer().catch((err) => {
+  log.error('Failed to start REST API', err);
+  process.exit(1);
+});
+
+// Start the mineflayer bot
 log.info(`Connecting to ${host}:${port} as ${username} — status: ${BotStatus.Starting}`);
 
 const bot = mineflayer.createBot({
@@ -34,3 +42,4 @@ bot.on('error', (err) => {
 bot.on('end', (reason) => {
   log.warn(`Disconnected: ${reason}`);
 });
+

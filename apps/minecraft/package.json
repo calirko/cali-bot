@@ -14,6 +14,8 @@
   "dependencies": {
     "@cali-bot/shared": "*",
     "dotenv": "^16.4.5",
+    "fastify": "^5.7.4",
+    "minecraft-server-util": "^5.4.4",
     "mineflayer": "^4.22.0"
   },
   "devDependencies": {
